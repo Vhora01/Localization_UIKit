@@ -1,0 +1,10 @@
+/* 
+  InfoPlist.strings
+  LocalizationDemo2
+
+  Created by Prakash on 19/05/24.
+  
+*/
+
+"CFBundleDisplayName" = "LocalizationDemo2";
+"NSHumanReadableCopyright" = "2016 Goldrush Computing Inc. All rights reserved.";
